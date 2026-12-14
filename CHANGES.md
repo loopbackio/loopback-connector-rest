@@ -1,4 +1,14 @@
-2026-11-13, Version 7.0.5
+2026-12-14, Version 7.0.6
+=========================
+
+ * chore(deps): update dependency loopback-datasource-juggler to v7.0.6 (renovate[bot])
+
+ * chore(deps): update dependency qs to v6.17.2 (renovate[bot])
+
+ * chore(deps): lock file maintenance (#337) (renovate[bot])
+
+
+2026-11-12, Version 7.0.5
 =========================
 
  * chore(deps): update dependency loopback-datasource-juggler to v7.0.5 (renovate[bot])
